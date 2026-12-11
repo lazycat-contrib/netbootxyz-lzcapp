@@ -1,16 +1,14 @@
 package: community.lazycat.app.netbootxyz
-version: 3.0.3
+version: 3.0.4
 name: netboot.xyz
 description: "Your favorite operating systems in one place: network-based bootable operating system installer (PXE) based on iPXE. Boot installers for dozens of systems over the network without USB drives."
 min_os_version: 1.5.0
 author: netbootxyz
 license: Apache-2.0
 homepage: https://netboot.xyz
-
 permissions:
   required:
     - net.internet
-
 locales:
   zh:
     name: "netboot.xyz"

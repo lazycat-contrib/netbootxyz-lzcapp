@@ -20,7 +20,8 @@ application:
 services:
   netbootxyz:
     # ghcr.io/netbootxyz/netbootxyz:latest@sha256:38dbd0bb1c6be8fa6449b5ea3b1a75e4a834dc538a9b5f2e23b2aa5deed828ce (upstream official multi-arch image)
-    image: ghcr.1ms.run/netbootxyz/netbootxyz:latest@sha256:38dbd0bb1c6be8fa6449b5ea3b1a75e4a834dc538a9b5f2e23b2aa5deed828ce
+    # upstream: ghcr.io/netbootxyz/netbootxyz:latest@sha256:9f2f21f4911f04cfdb15bdd0eb5e95995a29e6a754c9665ecdc7e6723903343a
+    image: ghcr.1ms.run/netbootxyz/netbootxyz:latest@sha256:9f2f21f4911f04cfdb15bdd0eb5e95995a29e6a754c9665ecdc7e6723903343a
     environment:
       - NGINX_PORT=80
       - WEB_APP_PORT=3000
